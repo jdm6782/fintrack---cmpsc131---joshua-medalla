@@ -1,0 +1,38 @@
+LIMIT|Groceries|150.00
+TX|01/03/2026|Paycheck|Income|2100.00
+TX|01/05/2026|Grocery Mart|Groceries|-86.47
+TX|01/07/2026|Apartment Rent|Rent|-950.00
+TX|01/09/2026|Electric Co|Utilities|-64.20
+TX|01/12/2026|Campus Bites|Dining|-18.75
+TX|01/15/2026|Movie Night|Entertainment|-24.00
+TX|01/18/2026|Bus Pass|Transport|-45.00
+TX|01/20/2026|Grocery Mart|Groceries|-72.10
+TX|01/22/2026|Shoe Store Return|Shopping|64.99
+TX|01/22/2026|Shoe Store|Shopping|-64.99
+TX|02/03/2026|Paycheck|Income|2100.00
+TX|02/05/2026|Grocery Mart|Groceries|-91.33
+TX|02/07/2026|Apartment Rent|Rent|-950.00
+TX|02/09/2026|Electric Co|Utilities|-58.10
+TX|02/11/2026|Campus Bites|Dining|-22.40
+TX|02/14/2026|Concert Tickets|Entertainment|-75.00
+TX|02/18/2026|Bus Pass|Transport|-45.00
+TX|02/21/2026|Grocery Mart|Groceries|-80.05
+TX|02/24/2026|Streaming Service|Entertainment|-15.99
+TX|03/03/2026|Paycheck|Income|2100.00
+TX|03/05/2026|Grocery Mart|Groceries|-95.60
+TX|03/07/2026|Apartment Rent|Rent|-950.00
+TX|03/09/2026|Electric Co|Utilities|-70.85
+TX|03/13/2026|Campus Bites|Dining|-19.10
+TX|03/16/2026|Textbook Store|Shopping|-120.00
+TX|03/16/2026|Textbook Refund|Shopping|120.00
+TX|03/19/2026|Bus Pass|Transport|-45.00
+TX|03/23/2026|Grocery Mart|Groceries|-88.90
+TX|03/27/2026|Streaming Service|Entertainment|-15.99
+TX|04/03/2026|Paycheck|Income|2100.00
+TX|04/05/2026|Grocery Mart|Groceries|-102.15
+TX|04/07/2026|Apartment Rent|Rent|-950.00
+TX|04/09/2026|Electric Co|Utilities|-66.40
+TX|04/12/2026|Campus Bites|Dining|-21.85
+TX|04/18/2026|Bus Pass|Transport|-45.00
+TX|04/22/2026|Concert Tickets|Entertainment|-50.00
+TX|04/26/2026|Grocery Mart|Groceries|-79.20
